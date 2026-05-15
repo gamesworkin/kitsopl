@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <link rel="icon" type="image/x-icon" href="icon.ico">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kits OPL Workin'Store</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at top, #0a0f1f, #000);
+  color: #fff;
+}
+
+/* MENU FIXO */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: rgba(10,10,20,0.9);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #00ffcc33;
+}
+
+.navbar a {
+  color: #00ffcc;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.header h1 {
+  color: #00ffcc;
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+/* GRID */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  background: #0f172a;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 0 15px #00ffcc22;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px #00ffcc88;
+}
+
+.card img {
+  width: 100%;
+}
+
+.title {
+  color: #00ffcc;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.desc {
+  color: #ccc;
+  font-size: 14px;
+  padding: 0 10px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 15px;
+  padding: 14px 22px;
+  background: linear-gradient(45deg, #00ffcc, #0099ff);
+  color: #000;
+  font-weight: bold;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+/* BADGE */
+.badge {
+  position: absolute;
+  margin: 10px;
+  background: #ff0033;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: #fff;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 22px;
+  text-decoration: none;
+  box-shadow: 0 0 15px #25D366;
+  z-index: 999;
+}
+
+/* ANIMAÇÃO ENTRADA */
+.card {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<div class="navbar">
+  <a href="https://gamesworkin.blogspot.com">🏠 Home</a>
+  <a target="_blank" href="https://br.shp.ee/1y7Mkvxo">🛒 Shopee</a>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+  <h1>🛒 Kits OPL PS2</h1>
+  <p>Escolha já o seu Kit OPL e não perca estas ofertas!</p>
+</div>
+
+<!-- PRODUTOS -->
+<div class="container">
+
+<div class="card">
+  <a href="https://www.mercadolivre.com.br/up/MLBU3826629671" target="_blank">
+    <img src="https://diarcnet.github.io/kitsopl/32.jpg">
+  </a>
+  <div class="title">Kit 32GB</div>
+  <div class="desc">Comece sua coleção.</div>
+  <a href="https://www.mercadolivre.com.br/up/MLBU3826629671" target="_blank" class="btn">Comprar</a>
+</div>
+
+<div class="card" style="position:relative;">
+  <div class="badge">🔥 Mais vendido</div>
+  <a href="https://www.mercadolivre.com.br/up/MLBU3886581166" target="_blank">
+    <img src="https://diarcnet.github.io/kitsopl/64.jpg">
+  </a>
+  <div class="title">Kit 64GB</div>
+  <div class="desc">Melhor escolha.</div>
+  <a href="https://www.mercadolivre.com.br/up/MLBU3886581166" target="_blank" class="btn">Comprar</a>
+</div>
+
+<div class="card" style="position:relative;">
+  <div class="badge" style="background:#00cc66;">💎 Completo</div>
+  <a href="https://www.mercadolivre.com.br/up/MLBU3826620313" target="_blank">
+    <img src="https://diarcnet.github.io/kitsopl/128.jpg">
+  </a>
+  <div class="title">Kit 128GB</div>
+  <div class="desc">Experiência completa.</div>
+  <a href="https://www.mercadolivre.com.br/up/MLBU3826620313" target="_blank" class="btn">Comprar</a>
+</div>
+
+</div>
+
+<!-- WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/5588988470190" target="_blank">💬</a>
+
+<!-- SOM -->
+<audio id="clickSound" src="https://www.soundjay.com/buttons/sounds/button-29.mp3"></audio>
+
+<script>
+document.querySelectorAll("a, .btn").forEach(el => {
+  el.addEventListener("click", () => {
+    document.getElementById("clickSound").play();
+  });
+});
+</script>
+
+</body>
+</html>
